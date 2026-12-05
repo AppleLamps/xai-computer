@@ -153,7 +153,7 @@ class TestToolNarration:
             ToolCallSpec(
                 id="s1",
                 name="search_file_contents",
-                arguments={"path": "C:/Users/lucas/Desktop", "query": "password"},
+                arguments={"path": "C:/Users/user/Desktop", "query": "password"},
             )
         ])
         assert "I’ll search bounded text files" in text

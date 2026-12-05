@@ -120,7 +120,7 @@ class TestSessionRoundTrip:
                     tool_name="run_command",
                     arguments={
                         "command": "python -m pytest tests/test_core.py",
-                        "working_dir": "C:\\Users\\lucas\\Desktop\\xai-computer",
+                        "working_dir": "C:\\Users\\user\\Desktop\\xai-computer",
                     },
                 )
             ],

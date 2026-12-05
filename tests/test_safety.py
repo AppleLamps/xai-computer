@@ -48,7 +48,7 @@ class TestTraversal:
         assert _has_traversal("foo/../../bar")
 
     def test_clean_paths(self) -> None:
-        assert not _has_traversal(r"C:\Users\lucas\Desktop")
+        assert not _has_traversal(r"C:\Users\user\Desktop")
         assert not _has_traversal("/home/user/docs")
 
     def test_traversal_rejected_by_require(self, tmp_allowed_root: Path) -> None:
@@ -74,7 +74,7 @@ class TestBlockedLocations:
         assert _hits_blocked_location(Path(path_str))
 
     @pytest.mark.parametrize("path_str", [
-        "C:/Users/lucas/Desktop/test",
+        "C:/Users/user/Desktop/test",
         "D:/MyData/files",
     ])
     def test_allowed(self, path_str: str) -> None:
